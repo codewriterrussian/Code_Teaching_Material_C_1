@@ -32,6 +32,18 @@
       "homework": "Q10, Q11, Q12, Q13",
       "homework_status": "pending",
       "next_class": "ZeroJudge：C 語言基礎題目實作，延續 for、while 迴圈與陣列的應用"
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "本機",
+      "planned_questions": "C語言_for_while_陣列_50題_學生練習版.ipynb（共50題）",
+      "completed_questions": "Q10, Q11",
+      "pending_questions": "ZeroJudge 題目",
+      "student_issue": "學生對先前所學程式設計概念的吸收與應用仍不夠熟練，尤其對陣列的基本操作、索引概念及陣列與迴圈的搭配使用較不熟悉，尚需加強基礎觀念與解題能力。",
+      "teaching_note": "建議適度放慢教學進度，增加基礎概念的複習與重複練習，透過程式逐步執行、變數追蹤及簡單範例，協助學生理解程式運作邏輯。待基礎能力穩定後，再逐步提高題目難度。",
+      "homework": "ZeroJudge 題目",
+      "homework_status": "pending",
+      "next_class": "檢討 ZeroJudge 作業，加強一維陣列、索引存取、for 與 while 迴圈，以及陣列與迴圈的整合應用。透過 APCS 初級難度的題目，評估學生對基礎概念的掌握程度及獨立解題能力。"
     }
 
   ]
