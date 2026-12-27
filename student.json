@@ -68,6 +68,18 @@
   "homework": "建議複習本堂課的 r937（分糖果）及 r938（學習計劃），並嘗試不依賴教師提示重新撰寫程式，加強陣列、迴圈及條件判斷的整合應用。",
   "homework_status": "pending",
   "next_class": "持續進行 APCS 初級題目練習，優先加強一維陣列、索引存取、陣列走訪、最大值與最小值搜尋，以及陣列與迴圈的整合應用。逐步安排限時解題練習，以提升程式撰寫速度、解題效率及獨立完成題目的能力。"
+},
+{
+  "date": "2026-12-26",
+  "platform": "本機（Jupyter Notebook）",
+  "planned_questions": "C_While_Arrays_20Q_Student.ipynb",
+  "completed_questions": "Q1、Q2、Q3、Q6、Q7、Q8（課堂練習）",
+  "pending_questions": "Q9、Q10（指定作業）；其餘題目進度待確認",
+  "student_issue": "外層迴圈的條件設定仍有小問題，數學邏輯的運用需要加強。",
+  "teaching_note": "本堂進行 while 迴圈與陣列綜合練習，針對迴圈條件及數學邏輯進行講解。建議課後重新檢視卡關處，並複習教師提供的程式註解。學生理解度建議評分：4/5（非實際評分）。",
+  "homework": "Q9、Q10，並複習本堂程式及註解。",
+  "homework_status": "pending",
+  "next_class": "確認作業完成情況，持續加強迴圈條件設定及數學邏輯。"
 }
 
   ]
